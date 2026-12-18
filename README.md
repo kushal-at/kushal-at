@@ -67,15 +67,6 @@ An in-browser resume builder that formats and exports ATS-compliant documents wi
 
 ---
 
-### Pizza Palace — Interactive Food Ordering Application
-
-A dynamic web application featuring an interactive pizza customizer, live cart state machine, and administrative dashboard.
-
-- **Architecture**: Component-driven vanilla JavaScript application built on top of Vite, utilizing HTML5 Canvas for dynamic visual composition and LocalStorage for state persistence.
-- **Core Capabilities**: Real-time layer composition on canvas as toppings are selected, dynamic item pricing calculation, slide-over order drawer, and administrative queue management.
-- **Stack**: `JavaScript (ES6+)` &middot; `Vite` &middot; `HTML5 Canvas` &middot; `Vanilla CSS` &middot; `LocalStorage`
-- **Links**: [Repository](https://github.com/kushal-at/PizzaPalace) &middot; [Live Demo](https://restaurant-demo-s776.vercel.app)
-
 ---
 
 ## Technical Stack
