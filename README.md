@@ -18,6 +18,32 @@ I build software across mobile platforms, deterministic AI agent systems, and cl
 
 ## Selected Work
 
+### OpenMBS — Structural Design Workbench
+
+An open-source desktop workbench for pre-engineered metal buildings. It takes a parametric building model through tapered-frame finite-element analysis, member and connection checks, and export to shop drawings and IFC4. The Rust workspace calls a C++20 solver with x86-64 SIMD routines. Verification tests check beam solutions and frame equilibrium.
+
+[Repository](https://github.com/kushal-at/OpenMBS) · [Releases](https://github.com/kushal-at/OpenMBS/releases) · [Verification tests](https://github.com/kushal-at/OpenMBS/blob/main/crates/core/tests/verification.rs)
+
+### VoxelScan — Android 3D Scanning
+
+A Kotlin and Jetpack Compose app that pairs CameraX frames with device orientation, builds meshes from captured keyframes, and exports assets as OBJ or FBX.
+
+[Repository](https://github.com/kushal-at/VoxelScan) · [Download APK](https://github.com/kushal-at/VoxelScan/releases/latest)
+
+### Polaris — Neuro-Symbolic Policy Agent
+
+An HR policy reasoning service that uses a language model to interpret questions and a deterministic rule engine to evaluate them. The Python and FastAPI service handles policy scope, versioning, priority, and conflicts, with an audit trail for decisions.
+
+[Repository](https://github.com/TechiestGeeks/Polaris)
+
+### CREST — Native Game Engine
+
+A C++ game engine and Rust editor with a Direct3D 12 renderer, an entity-component system, and a particle effects system. The editor provides a visual scene workspace and tooling for assets and procedural sound.
+
+---
+
+## More Projects
+
 ### WalkNext — Offline-First Walking Tracker
 
 A privacy-first Android application designed for 100% offline step and fitness tracking without telemetry, external servers, or ads.
@@ -27,18 +53,6 @@ A privacy-first Android application designed for 100% offline step and fitness t
 - **Privacy Model**: Zero network permissions declared; all telemetry and user data remain on-device.
 - **Stack**: `Kotlin` &middot; `Jetpack Compose` &middot; `Room DB` &middot; `MVVM` &middot; `Coroutines`
 - **Links**: [Repository](https://github.com/kushal-at/WalkNext) &middot; [Releases (APK)](https://github.com/kushal-at/WalkNext/releases/latest)
-
----
-
-### Polaris — Neuro-Symbolic Enterprise Policy Agent
-
-An enterprise policy reasoning agent that combines large language models with a deterministic rule engine to eliminate hallucinations in regulated HR environments.
-
-- **Architecture**: Decouples natural language intent extraction from decision logic. Query semantics are mapped into structured rule constraints evaluated by an isolated rule engine.
-- **Core Capabilities**: Deterministic policy evaluation, automated conflict resolution with escalation paths, and immutable JSON audit trails for compliance reporting.
-- **Deployment**: FastAPI service containerized with support for local, air-gapped LLM runtimes.
-- **Stack**: `Python` &middot; `FastAPI` &middot; `Neuro-Symbolic Engine` &middot; `Local LLM`
-- **Links**: [Repository](https://github.com/TechiestGeeks/Polaris)
 
 ---
 
